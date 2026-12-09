@@ -5,7 +5,7 @@ Landing de un servicio de auditoría de software con HTML y CSS.
 **Samuel Monsalve · Clan Tesla AM · Cohorte 8**
 
 - Repositorio: https://github.com/SAMUCODEX/valhalla-landing-Samuel-Monsalve/
-- Sitio publicado: 
+- Sitio publicado: https://samucodex.github.io/valhalla-landing-Samuel-Monsalve/
 
 ## Capturas
 

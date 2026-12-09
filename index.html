@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valhalla</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+        corePlugins: { preflight: false },
+        theme: {
+            extend: {
+                colors: {
+                    accent: 'var(--color-accent)',
+                    ink: 'var(--color-on-accent)',
+                    surface: 'var(--color-surface)'
+                },
+                fontFamily: { inter: ['Inter', 'sans-serif'] }
+            }
+        }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header id="home">
+        <span>Valhalla</span>
+        <nav>
+            <ul>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Cómo funciona</a></li>
+                <li><a href="#faq">Preguntas frecuentes</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <section class="hero">
+        <h1><span>Soluciones inteligentes para hacer crecer</span> tu negocio en línea</h1>
+         <p>
+          Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+          ayudamos a lanzar software confiable.
+         </p>
+        <form class="signup-form">
+         <label for="hero-email">Ingresa tu correo electrónico</label>
+         <input type="email" id="hero-email" placeholder="correo@ejemplo.com" required>
+         <button type="submit">Suscribirme</button>
+        </form>
+    </section>
+
+    <section id="about">
+     <p class="section-label">Nosotros</p>
+        <h2>El mejor lugar para auditar tu software</h2>
+         <p>
+         Combinamos revisiones humanas y herramientas automáticas para encontrar errores, 
+         vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades
+         y pasos concretos para corregir.
+         </p>
+        <a href="#services">Conoce más...</a>
+        <img src="assets/img/pgr.webp" alt="">
+    </section>
+
+    <section id="services">
+     <p class="section-label">¿Cómo funciona?</p>
+        <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+         <p>
+         Startups, agencias y áreas de TI confían en nosotros para mantener su software sano 
+         mientras crecen.
+         </p>
+         <ul>
+            <li>
+                <img class="service-icon" src="assets/icons/upload.svg" alt="" width="40" height="40">
+                <h3>Publicación</h3>
+                <p>Planea, revisa y publica cada versión con controles de calidad automáticos</p>
+            </li>
+            <li>
+                <img class="service-icon" src="assets/icons/chart.svg" alt="" width="40" height="40">   
+                <h3>Analítica</h3>
+                <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+            </li>
+            <li>
+                <img class="service-icon" src="assets/icons/headphones.svg" alt="" width="40" height="40">
+                <h3>Acompañamiento</h3>
+                <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+            </li>
+        </ul>
+    </section>
+
+    <section id="faq">
+        <h2>Preguntas frecuentes</h2>
+        
+        <details>
+            <summary>¿Cómo me registro en el servicio?</summary>
+            <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+        </details>
+
+        <details>
+            <summary>¿Qué debo preparar antes de empezar?</summary>
+            <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+        </details>
+
+        <details>
+            <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+            <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+        </details>
+
+        <h3>¿Cómo podemos ayudarte?</h3>
+        <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+        <form class="signup-form">
+            <label for="faq-email">Ingresa tu correo electrónico</label>
+            <input type="email" id="faq-email" placeholder="correo@ejemplo.com" required>
+            <button type="submit">Suscribirme</button>
+        </form>
+
+    </section>
+
+    <section id="testimonials">
+     <p class="section-label">Testimonios</p>
+        <h2>Lo que dicen nuestros clientes</h2>
+        <ul>
+            <li id="testimonial-1">
+                <figure>
+                  <blockquote>
+                     <p>- Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                  </blockquote>
+                 <figcaption>- Amelia Ortiz, Gerente general</figcaption>
+                </figure>
+            </li>
+            <li id="testimonial-2">
+                <figure>
+                  <blockquote>
+                    <p>- Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+                  </blockquote>
+                 <figcaption>- Jacobo Restrepo, CTO</figcaption>
+                </figure>
+            </li>
+            <li id="testimonial-3">
+                <figure>
+                  <blockquote>   
+                    <p>- Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                  </blockquote>
+                 <figcaption>- Mariana Quintero, Líder de producto</figcaption>
+                </figure>
+            </li>
+        </ul>
+     <nav>
+        <h3>Nuestros testimonios</h3>
+      <ul>
+        <li><a href="#testimonial-1">1</a></li>
+        <li><a href="#testimonial-2">2</a></li>
+        <li><a href="#testimonial-3">3</a></li>
+      </ul>
+     </nav>
+    </section>
+    <section id="pricing" class="mx-auto max-w-6xl px-4 py-12 font-inter sm:px-6 md:py-16">
+     <h2 class="mb-6 text-center">Precios</h2>
+      <ul class="m-0 grid grid-cols-1 list-none gap-4 p-0 lg:grid-cols-3">
+        <li class="rounded-3xl bg-surface p-6">
+            <h3>Básico</h3>
+            <p class="font-bold">40 USD por repositorio al mes</p>
+            <ul class="mb-4 list-disc pl-5">
+                <li>Revisión de hasta 2 repositorios</li>
+                <li>Reporte de hallazgos</li>
+                <li>Recomendaciones de corrección</li>
+            </ul>
+            <a href="#faq" class="inline-block rounded-full bg-accent px-4 py-2 font-semibold text-ink no-underline hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Consultar plan</a>
+        </li>
+        <li class="rounded-3xl bg-surface p-6">
+            <h3>Pro</h3>
+            <p class="font-bold">70 USD por repositorio al mes</p>
+            <ul class="mb-4 list-disc pl-5">
+                <li>Revisión de hasta 5 repositorios</li>
+                <li>Informe que explica el impacto de cada hallazgo</li>
+                <li>Lista de correcciones ordenada por prioridad</li>
+            </ul>
+            <a href="#faq" class="inline-block rounded-full bg-accent px-4 py-2 font-semibold text-ink no-underline hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Consultar plan</a>
+        </li>
+        <li class="rounded-3xl bg-surface p-6">
+            <h3>Empresa</h3>
+            <p class="font-bold">110 USD por repositorio al mes</p>
+            <ul class="mb-4 list-disc pl-5">
+                <li>Revisión de hasta 10 repositorios</li>
+                <li>Resumen de riesgos por repositorio</li>
+                <li>Plan de corrección para coordinar el trabajo del equipo</li>
+            </ul>
+            <a href="#faq" class="inline-block rounded-full bg-accent px-4 py-2 font-semibold text-ink no-underline hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Consultar plan</a>
+        </li>
+      </ul>
+    </section>
+</main>
+
+ <footer>
+  <p>© 2024 Valhalla. Todos los derechos reservados.</p>
+    <nav>
+     <ul>
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#services">Servicios</a></li>
+      <li><a href="#testimonials">Testimonios</a></li>
+      <li><a href="#home">Volver arriba ↑</a></li>
+     </ul>
+    </nav>
+ </footer>
+
+
+</body>
+</html>
